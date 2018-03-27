@@ -1,6 +1,6 @@
-Our road to victory:
+## Our road to victory:
 
-## Goal 1:
+### Goal 1:
 * Define specific tasks for main units
   * [Backend processes](https://github.com/mhbeals/1F427_Productivity/wiki/backend-processes)
     * [Database](https://github.com/mhbeals/1F427_Productivity/wiki/database)
@@ -16,17 +16,18 @@ Our road to victory:
 * Order tasks based on dependencies (which tasks in parallel and in order)
 * Assign tasks to team members
 
-## Goal 2
+### Goal 2
 * Create basic database structure
 * Create placeholder interface
 * Create basic input protocols (frontend)
 
-## Goal 3
+### Goal 3
 * Create backend protocols (input/store data/authentication)
 * Create frontend analytics protocols (retrieval, display)
 * Create or obtain art assets / interface schemes
 
-# Goal 4
+### Goal 4
 * Bug hunt
 * Juice the interface
-# Testing
+
+### Testing
