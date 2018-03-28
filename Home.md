@@ -17,7 +17,7 @@ Is your solution purely self-serving, or is it enabling in some other way. You n
 
 The advice here is indicative; other justifications in this space are welcome (within the constraints of presenting).
 
-##2. Implementation and infrastructure  
+## 2. Implementation and infrastructure  
 
 Are you following research software best practice for the use of infrastructure? Is a source code repository being used? Is there documentation? Are appropriate services and infrastructure being used (e.g. cloud computing, databases)?
 
