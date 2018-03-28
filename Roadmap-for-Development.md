@@ -20,14 +20,17 @@
 * Create basic database structure
 * Create placeholder interface
 * Create basic input protocols (frontend)
+* Document database / interface / input protocals
 
 ### Goal 3
 * Create backend protocols (input/store data/authentication)
 * Create frontend analytics protocols (retrieval, display)
 * Create or obtain art assets / interface schemes
+* Document backend / analytics
 
 ### Goal 4
 * Bug hunt
 * Juice the interface
+* Finalise documentation
 
 ### Testing
