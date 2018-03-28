@@ -14,6 +14,7 @@ The database for the application is stored in a SQLite database.  It contains th
 *Emoji*
 + emoji_code: The unicode for the emoji chosen
 + group: The type of the emoji (0: happy, 1: not so happy, 2: working/thinking, 3: fun!)
++ name: The 'human readable' name for the emoji
 
 *Unit*
 + unit_text: The text of the unit types
