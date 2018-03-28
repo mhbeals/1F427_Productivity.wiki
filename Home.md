@@ -9,13 +9,11 @@ Welcome to the 1F427_Productivity wiki!
 -------
 ## 1. Novelty, creativity, coolness and/or usefulness
 
-Can you clearly define the problem that is being solved and how are you trying to solve it?
+In a world of increasing institutional, governmental and social metrics, we don’t need another one&mdash;or do we? Productivity is extremely difficult to track. Can we really measure it in lines of code, miles run or words written? What about analysis, thought and revision? What about discussion? How does “work done” really relate to “productivity”? And how does all this “work” affect us as human beings?
 
-Are you doing something new, better, slick or really useful to yourself or others?
+*🐧 Productivity* is a new take on the to-do app. Rather than provide you with cruel metrics that quantify you as the sum of your outputs, *🐧 Productivity* provides a relaxed, slightly unhinged way of reflecting on daily activities and how they affect your emotional state&mdash;without the pressure or privacy concerns of social media; to congratulate successes and take *not so happy* moments in irreverent stride.
 
-Is your solution purely self-serving, or is it enabling in some other way. You need to  provide reasons as to how your HD benefits a wider community of potential users/developers to get the best marks during assessment.
-
-The advice here is indicative; other justifications in this space are welcome (within the constraints of presenting).
+Because the application is highly customizable, it provides not only a ready-made means of tracking your day, but a container for injecting your own sense of humour, or pedantic timekeeping, into the choice of emojis and quantifiers through human-readable update formats
 
 ## 2. Implementation and infrastructure  
 
@@ -23,7 +21,7 @@ Are you following research software best practice for the use of infrastructure?
 
 If you are building on existing work, it’s essential that you are clear about what was done at the HD in terms of adding features and functionality etc. (If this is not clear you will lose marks).
 
-Does your solution work for the stated purpose - can this be shown during the demo?
+**The demo provides all the initially proposed.**
 
 If your team is developing a standard, are you using collaborative techniques and tools to allow contribution from the whole team?
 
