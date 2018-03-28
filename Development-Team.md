@@ -1,5 +1,6 @@
-+ Adam Jackson
-+ James Graham
-+ [M. H. Beals, Lecturer in Digital History, Loughborough University](http://www.mhbeals.com)
-+ Matt Williams
-+ Paddy McCann
++ Adam Jackson, Chemistry, University College London
++ James Graham, ECS, University of Southampton
++ M. H. Beals, History, Loughborough University
++ Matt Williams, SA2C, Swansea University
++ Mark Dawson, ACRC, University of Bristol
++ Paddy McCann, St. Andrews Library
