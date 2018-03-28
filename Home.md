@@ -21,12 +21,6 @@ This projected followed best practice in its choice of an open source code repos
 
 **The demo provides all the initially proposed features.**
 
-If your team is developing a standard, are you using collaborative techniques and tools to allow contribution from the whole team?
-
-For paper hackathons involving presentation of data or analysis, are you using reproducible frameworks for the paper authoring?
-
-For other research software related hacks, is it clear you are using best practice in the construction of the work?
-
 ## 4. Project transparency
 
 All of our code, the backend and web interface, is available on a [github repository](https://github.com/mhbeals/1F427_Productivity/) with a MIT license, using the open source and widely available dependencies Django and Bootstrap. 
