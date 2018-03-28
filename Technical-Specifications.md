@@ -1,6 +1,6 @@
 ## Database
 
-The database for the application is stored in a SQLite database.  It contains the following tables:
+The database for the application is stored in a server-side SQLite database.  It contains the following tables:
 
 *Task*
 + task_text: The string entered by users of their task name
@@ -16,7 +16,9 @@ The database for the application is stored in a SQLite database.  It contains th
 + group: The type of the emoji (0: happy, 1: not so happy, 2: working/thinking, 3: fun!)
 + name: The 'human readable' name for the emoji
 
+Emojis types are populated using a JSON structure (fixtures/emojis.json)
+
 *Unit*
 + unit_text: The text of the unit types
 
-The different unit types available to users are held in a YAML structure (units.yaml)
+The different unit types available to users are held in a YAML structure (fixtures/units.yaml)
