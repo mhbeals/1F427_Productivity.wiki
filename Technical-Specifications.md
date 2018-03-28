@@ -18,3 +18,5 @@ The database for the application is stored in a SQLite database.  It contains th
 
 *Unit*
 + unit_text: The text of the unit types
+
+The different unit types available to users are held in a YAML structure (units.yaml)
