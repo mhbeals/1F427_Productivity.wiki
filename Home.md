@@ -17,9 +17,7 @@ Because the application is highly customizable, it provides not only a ready-mad
 
 ## 2. Implementation and infrastructure  
 
-Are you following research software best practice for the use of infrastructure? Is a source code repository being used? Is there documentation? Are appropriate services and infrastructure being used (e.g. cloud computing, databases)?
-
-If you are building on existing work, it’s essential that you are clear about what was done at the HD in terms of adding features and functionality etc. (If this is not clear you will lose marks).
+This projected followed best practice in its choice of an open source code repository and the inclusion of relevant documentation for installation, use and modification as well as the inclusion of open, stable dependencies for building the web application. We have also included a software citation file to encourage fair attribution to all team members.
 
 **The demo provides all the initially proposed.**
 
@@ -29,31 +27,17 @@ For paper hackathons involving presentation of data or analysis, are you using r
 
 For other research software related hacks, is it clear you are using best practice in the construction of the work?
 
-## 3. Demo and presentation
-
-Did the presentation and demo show how your hack has fulfilled the judging criteria?
-
-Did your team communicate the essence of why they did what they did and why it was important?
-
-If your team were demonstrating results (e.g. from an analysis), were they appropriate for the data chosen?
-
 ## 4. Project transparency
 
-Was your source code available on an open repository at presentation time? Teams may choose to work open or work closed. If you happen to decide that you want a publication from this work then you may choose to be open about your methods but not your data, for example. However, building and being able to build on each other's work during the HD will be viewed favourably.
+All of our code, the backend and web interface, is available on a [github repository](https://github.com/mhbeals/1F427_Productivity/) with a MIT license, using the open source and widely available dependencies Django and Bootstrap. 
 
-If you happen to decide that you want a publication from this work then you may choose to be open about your methods but not your data, for example.
-
-Ideally your repository should contain a README covering configuration, make and run instructions included with the code. In addition there should be a brief description of the project and what the software/scripts do, along with a license. 
-
-These criteria may not be directly relevant for certain categories of entry; in this case other aspects of transparency and openness will be used as decided upon by the judging panel.
+The repository contains a README and installation script as well as the usage information included in this wiki.
 
 ## 5. Future potential
 
-Was it clear how your work could be taken forward in the future, could it modify existing work, or be part of a new paper, initiative or bid?
+We are excited about the future potential of this application. Although the web interface is not directly translated into mobile development, the design principles and underlying code should lead to a straightforward port in the future.
 
-Were ideas of future steps provided?
-
-Was it mere fun or did the idea show usefulness in the long term?
+It is hoped that the next stage of the project will allow for an on-the-go mobile app that allows academics to regain a bit of their humanity and work-life balance and a much needed escape from more career-focused metrics. Although it is "a bit of fun", regularly challenging your conceptions about what productivity means, and what types of activities we really enjoy and when, is vital to our continuing mental health.  
 
 ## 6. Team work
 Although Melodee initially proposed the project, this was truly a collaborative design and implementation project.  All members of the team contributed to the design, code and interface of the application, building upon our backgrounds in HTML/CSS, Python, Django and graphic design. In particular, James Graham and Matt Williams acted as Django Gurus, calmly training us in the mystic ways of models and fixtures as we built up the database and web interface.
