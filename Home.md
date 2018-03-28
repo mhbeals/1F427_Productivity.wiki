@@ -56,12 +56,8 @@ Were ideas of future steps provided?
 Was it mere fun or did the idea show usefulness in the long term?
 
 ## 6. Team work
+Although Melodee initially proposed the project, this was truly a collaborative design and implementation project.  All members of the team contributed to the design, code and interface of the application, building upon our backgrounds in HTML/CSS, Python, Django and graphic design. In particular, James Graham and Matt Williams acted as Django Gurus, calmly training us in the mystic ways of models and fixtures as we built up the database and web interface.
 
-Was your team led well, were they able to involve all interested team members?
-Were non-technical members directed towards meaningful contributions; e.g. documentation, testing, usability and logo design in the case of more software-related hacks?
+We began the day by identifying all major tasks to be undertaken and discussing which could be done in parallel and which in sequence before pairs or individuals volunteered to tackle them. We utilised Github **wikis** for constant documentation and **issues** to signal our current work and when it was complete. Morale was boosted by using the "paper version" of our app to record our tasks with emojis as we went along as well as a supply of healthy and delicious snacks.
 
-Did your team’s software practices support synchronised working and decrease duplication? Did your team achieve more together than would have been possible separately?
-
-Was your team atmosphere healthy: disagreements are fine, but were they conducted agreeably?
-
-Did it appear enjoyable and/or fun to be part of your team?
+We also made vocal calls when pushing new features, to let everyone in the room know if they should pull new versions. As the day progressed, individuals volunteered to take on next steps, often in different areas (database filling, coding, web interface, graphic design) than they had been working on previously.
