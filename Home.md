@@ -19,7 +19,7 @@ Because the application is highly customizable, it provides not only a ready-mad
 
 This projected followed best practice in its choice of an open source code repository and the inclusion of relevant documentation for installation, use and modification as well as the inclusion of open, stable dependencies for building the web application. We have also included a software citation file to encourage fair attribution to all team members.
 
-**The demo provides all the initially proposed.**
+**The demo provides all the initially proposed features.**
 
 If your team is developing a standard, are you using collaborative techniques and tools to allow contribution from the whole team?
 
